@@ -121,8 +121,9 @@ never the only one certifying it.
 
 Results are published as they come out, including the negative ones and my own
 mistakes. Each project states its stage plainly: specification, prototype, or
-validated. Engines are open source under AGPL; clinical components open after
-validation.
+validated. Open projects state their licence in their own repository:
+libraries under MIT or Apache-2.0, engines under AGPL-3.0. Clinical components
+open after validation.
 
 ## Collaboration
 
