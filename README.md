@@ -37,6 +37,9 @@ Adding Capabilities Without Silent Regression: A Frozen Core, Capability Routing
 **[Live projects](https://nabvian.github.io/)**<br>
 nabvian.github.io: live demos and research showcases
 
+**[Open source](https://nabvian.github.io/opensource/)**<br>
+Libraries, open-core engines, research projects and open data
+
 **[Email](mailto:engikd1993@gmail.com)**<br>
 engikd1993@gmail.com
 
@@ -85,6 +88,22 @@ reaction networks and checking the answers read back from noisy measurements
 against an independent reference. Q-BenchMed runs in simulation; BioCompute is
 at model-level proof of concept.
 Public: [qbenchmed](https://github.com/nabvian/qbenchmed)
+
+## Open source
+
+Everything I release openly is collected in one repository,
+[nabvian/opensource](https://github.com/nabvian/opensource), organised by kind,
+with a catalogue at [nabvian.github.io/opensource](https://nabvian.github.io/opensource/).
+Each project keeps its own repository, licence and live demo.
+
+| Kind | Project | What it is | Licence |
+|---|---|---|---|
+| Library · Rust | [Spectrix](https://github.com/nabvian/opensource/tree/main/libraries/rust/spectrix) | X-ray tube spectra, half-value layers, kerma and beam quality on current open physics data; within about 1% of PTB's measured reference beams | MIT |
+| Library · Python | [Graphspace](https://github.com/nabvian/graphspace) | Typed computational graphs with resource contracts and execution evidence | Apache-2.0 |
+| Open core · Rust | [ORPHARA engine](https://github.com/nabvian/orphara-engine) | The disease-blind reasoning engine for rare-disease decision support | AGPL-3.0 |
+| Open core · TypeScript | [CARETRACE core](https://github.com/nabvian/caretrace-core) | The deterministic core of evidence audit for fragmented medical records | AGPL-3.0 |
+| Project · benchmark | [Q-BenchMed](https://github.com/nabvian/qbenchmed) | Quantum versus classical optimisation on a real biomarker-selection problem | AGPL-3.0 |
+| Open data | [UMNA results](https://github.com/nabvian/umna-benchmarks) | Preregistrations, raw results and provenance; the code is not yet open | CC BY 4.0 |
 
 ## Currently
 
